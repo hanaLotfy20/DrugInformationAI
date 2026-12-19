@@ -1,0 +1,5261 @@
+{
+ "gelato": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 140,
+  "share": 0.99
+ },
+ "bencocaine": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 132,
+  "share": 1.0
+ },
+ "advance": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 131,
+  "share": 0.97
+ },
+ "burkhart": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 130,
+  "share": 0.98
+ },
+ "patterson": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 130,
+  "share": 1.0
+ },
+ "comfortcaine": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 128,
+  "share": 0.99
+ },
+ "astra": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 127,
+  "share": 1.0
+ },
+ "candee": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 127,
+  "share": 1.0
+ },
+ "defend": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 127,
+  "share": 1.0
+ },
+ "pearson": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 127,
+  "share": 1.0
+ },
+ "quala": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 127,
+  "share": 1.0
+ },
+ "safco": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 127,
+  "share": 1.0
+ },
+ "hair": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 98,
+  "share": 0.91
+ },
+ "ibuprofenchildrens": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 85,
+  "share": 1.0
+ },
+ "anticavity": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 78,
+  "share": 1.0
+ },
+ "brisaawaken": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 73,
+  "share": 1.0
+ },
+ "brisaluminous": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 73,
+  "share": 1.0
+ },
+ "brisatropical": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 73,
+  "share": 1.0
+ },
+ "crestfresh": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 73,
+  "share": 1.0
+ },
+ "crestplus": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 73,
+  "share": 1.0
+ },
+ "crestplusdeep": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 73,
+  "share": 1.0
+ },
+ "numbify": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 71,
+  "share": 1.0
+ },
+ "everyday": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 69,
+  "share": 0.99
+ },
+ "milk": {
+  "ingredients": [
+   "MAGNESIUM HYDROXIDE"
+  ],
+  "labels": 69,
+  "share": 1.0
+ },
+ "guardian": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 69,
+  "share": 0.96
+ },
+ "antispetic": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 68,
+  "share": 0.99
+ },
+ "brush": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 68,
+  "share": 0.88
+ },
+ "superior": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 63,
+  "share": 1.0
+ },
+ "aspirinlow": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 57,
+  "share": 1.0
+ },
+ "neutrogena": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 55,
+  "share": 0.84
+ },
+ "honey": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 52,
+  "share": 0.94
+ },
+ "sugar": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 52,
+  "share": 0.98
+ },
+ "sudogest": {
+  "ingredients": [
+   "PSEUDOEPHEDRINE"
+  ],
+  "labels": 50,
+  "share": 0.98
+ },
+ "clearlax": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 3350"
+  ],
+  "labels": 50,
+  "share": 1.0
+ },
+ "robafen": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN"
+  ],
+  "labels": 44,
+  "share": 0.89
+ },
+ "loratadineantihistamine": {
+  "ingredients": [
+   "LORATADINE"
+  ],
+  "labels": 44,
+  "share": 1.0
+ },
+ "acetaminophenextra": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 43,
+  "share": 1.0
+ },
+ "migraine": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "ASPIRIN",
+   "CAFFEINE"
+  ],
+  "labels": 40,
+  "share": 0.93
+ },
+ "stimulant": {
+  "ingredients": [
+   "BISACODYL"
+  ],
+  "labels": 40,
+  "share": 0.8
+ },
+ "daylogic": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 39,
+  "share": 0.97
+ },
+ "excedrin": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "ASPIRIN",
+   "CAFFEINE"
+  ],
+  "labels": 38,
+  "share": 0.89
+ },
+ "hims": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 36,
+  "share": 0.97
+ },
+ "biofreeze": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 35,
+  "share": 0.94
+ },
+ "naturally": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 35,
+  "share": 1.0
+ },
+ "dragon": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 35,
+  "share": 0.83
+ },
+ "completedual": {
+  "ingredients": [
+   "CALCIUM CARBONATE",
+   "FAMOTIDINE",
+   "MAGNESIUM HYDROXIDE"
+  ],
+  "labels": 35,
+  "share": 1.0
+ },
+ "blemish": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 34,
+  "share": 0.94
+ },
+ "tums": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 33,
+  "share": 0.97
+ },
+ "purelax": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 3350"
+  ],
+  "labels": 33,
+  "share": 1.0
+ },
+ "gentlelax": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 3350"
+  ],
+  "labels": 32,
+  "share": 1.0
+ },
+ "smoothlax": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 3350"
+  ],
+  "labels": 32,
+  "share": 1.0
+ },
+ "lavender": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 31,
+  "share": 0.94
+ },
+ "numb": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 30,
+  "share": 0.87
+ },
+ "zyrtec": {
+  "ingredients": [
+   "CETIRIZINE"
+  ],
+  "labels": 30,
+  "share": 0.9
+ },
+ "allergychildrens": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 29,
+  "share": 1.0
+ },
+ "nasopro": {
+  "ingredients": [
+   "FLUTICASONE"
+  ],
+  "labels": 29,
+  "share": 1.0
+ },
+ "rose": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 29,
+  "share": 1.0
+ },
+ "hurricainetopical": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 29,
+  "share": 1.0
+ },
+ "laxativegentle": {
+  "ingredients": [
+   "BISACODYL"
+  ],
+  "labels": 29,
+  "share": 1.0
+ },
+ "cortizone": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 28,
+  "share": 1.0
+ },
+ "yowch": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 28,
+  "share": 1.0
+ },
+ "royal": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 28,
+  "share": 0.86
+ },
+ "almay": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 28,
+  "share": 1.0
+ },
+ "pepto": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 27,
+  "share": 0.93
+ },
+ "freegells": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 26,
+  "share": 1.0
+ },
+ "equalineclassic": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 26,
+  "share": 1.0
+ },
+ "cbdmedic": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 25,
+  "share": 0.8
+ },
+ "equqline": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 25,
+  "share": 1.0
+ },
+ "antidiarrheal": {
+  "ingredients": [
+   "LOPERAMIDE",
+   "SIMETHICONE"
+  ],
+  "labels": 25,
+  "share": 1.0
+ },
+ "excedrinmigraine": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "ASPIRIN",
+   "CAFFEINE"
+  ],
+  "labels": 25,
+  "share": 1.0
+ },
+ "claritin": {
+  "ingredients": [
+   "LORATADINE"
+  ],
+  "labels": 24,
+  "share": 0.88
+ },
+ "topcaregentle": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 23,
+  "share": 0.96
+ },
+ "hismile": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 22,
+  "share": 1.0
+ },
+ "preferred": {
+  "ingredients": [
+   "DOCUSATE"
+  ],
+  "labels": 21,
+  "share": 0.95
+ },
+ "hers": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 21,
+  "share": 1.0
+ },
+ "tension": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE"
+  ],
+  "labels": 20,
+  "share": 1.0
+ },
+ "acetaminophenregular": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 20,
+  "share": 1.0
+ },
+ "aleve": {
+  "ingredients": [
+   "NAPROXEN"
+  ],
+  "labels": 20,
+  "share": 0.8
+ },
+ "aspirinenteric": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 20,
+  "share": 1.0
+ },
+ "hyveeantiseptic": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 20,
+  "share": 1.0
+ },
+ "nufabrx": {
+  "ingredients": [
+   "CAPSAICIN"
+  ],
+  "labels": 19,
+  "share": 1.0
+ },
+ "pink": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 19,
+  "share": 0.89
+ },
+ "keeps": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 18,
+  "share": 1.0
+ },
+ "primo": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 18,
+  "share": 1.0
+ },
+ "sunburn": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 18,
+  "share": 1.0
+ },
+ "fiber": {
+  "ingredients": [
+   "PSYLLIUM"
+  ],
+  "labels": 18,
+  "share": 0.89
+ },
+ "motrin": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 18,
+  "share": 0.89
+ },
+ "ismile": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 18,
+  "share": 1.0
+ },
+ "large": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 17,
+  "share": 0.82
+ },
+ "vichy": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 17,
+  "share": 0.88
+ },
+ "freshen": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 17,
+  "share": 0.82
+ },
+ "colgatemax": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 17,
+  "share": 1.0
+ },
+ "allervarx": {
+  "ingredients": [
+   "LORATADINE"
+  ],
+  "labels": 17,
+  "share": 1.0
+ },
+ "marcsblue": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 17,
+  "share": 1.0
+ },
+ "marcsoriginal": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 17,
+  "share": 1.0
+ },
+ "marcsspring": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 17,
+  "share": 1.0
+ },
+ "guaifenesinextended": {
+  "ingredients": [
+   "GUAIFENESIN"
+  ],
+  "labels": 17,
+  "share": 1.0
+ },
+ "aspercreme": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 16,
+  "share": 0.81
+ },
+ "regoxidine": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 16,
+  "share": 1.0
+ },
+ "beard": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 16,
+  "share": 0.94
+ },
+ "moisturizing": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 16,
+  "share": 0.94
+ },
+ "pore": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 16,
+  "share": 0.94
+ },
+ "enteric": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 16,
+  "share": 0.88
+ },
+ "aplicare": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 15,
+  "share": 0.93
+ },
+ "tartar": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "leave": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "meihei": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "olive": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "rice": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "afrin": {
+  "ingredients": [
+   "OXYMETAZOLINE"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "aurophen": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "indoor": {
+  "ingredients": [
+   "LORATADINE"
+  ],
+  "labels": 15,
+  "share": 0.93
+ },
+ "perrigo": {
+  "ingredients": [
+   "LORATADINE",
+   "PSEUDOEPHEDRINE"
+  ],
+  "labels": 15,
+  "share": 1.0
+ },
+ "euthymol": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "crestpro": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "tolnafate": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "sinucleanse": {
+  "ingredients": [
+   "SODIUM BICARBONATE",
+   "SODIUM CHLORIDE"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "once": {
+  "ingredients": [
+   "OLOPATADINE"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "bamboo": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "ginger": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "silicone": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "tooth": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "dentalclean": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "herbion": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "antigingivitis": {
+  "ingredients": [
+   "CETYLPYRIDINIUM"
+  ],
+  "labels": 14,
+  "share": 1.0
+ },
+ "mens": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 13,
+  "share": 0.85
+ },
+ "earwax": {
+  "ingredients": [
+   "CARBAMIDE PEROXIDE"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "dove": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "stopain": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "pressure": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "compound": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "clearmen": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "professional": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 13,
+  "share": 0.85
+ },
+ "hoxlbin": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "daytimenon": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "DEXTROMETHORPHAN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "tidefresh": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 13,
+  "share": 0.92
+ },
+ "carols": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 13,
+  "share": 1.0
+ },
+ "clearcomplete": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "anefrin": {
+  "ingredients": [
+   "OXYMETAZOLINE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "nasaloriginal": {
+  "ingredients": [
+   "OXYMETAZOLINE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "midol": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE",
+   "PYRILAMINE"
+  ],
+  "labels": 12,
+  "share": 0.83
+ },
+ "aquacool": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "bphxvcm": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "mwgzdsx": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "optimax": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "northside": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "hydrocortisonewith": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "united": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "tikuns": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "soft": {
+  "ingredients": [
+   "SODIUM BICARBONATE",
+   "SODIUM CHLORIDE"
+  ],
+  "labels": 12,
+  "share": 0.92
+ },
+ "amazonultra": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "lepnuns": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "lukgain": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "nrmrqz": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "rhinoost": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "smelling": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "thitfam": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "unikinesys": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "wxmx": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "mucusextended": {
+  "ingredients": [
+   "GUAIFENESIN"
+  ],
+  "labels": 12,
+  "share": 1.0
+ },
+ "tattoo": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 11,
+  "share": 1.0
+ },
+ "anyi": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 11,
+  "share": 1.0
+ },
+ "assorted": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 11,
+  "share": 0.82
+ },
+ "delsym": {
+  "ingredients": [
+   "DEXTROMETHORPHAN"
+  ],
+  "labels": 11,
+  "share": 0.91
+ },
+ "crestclean": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 11,
+  "share": 1.0
+ },
+ "delta": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 11,
+  "share": 1.0
+ },
+ "peace": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 11,
+  "share": 1.0
+ },
+ "plak": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 11,
+  "share": 0.82
+ },
+ "true": {
+  "ingredients": [
+   "COAL TAR"
+  ],
+  "labels": 11,
+  "share": 0.82
+ },
+ "acme": {
+  "ingredients": [
+   "ALCOHOL",
+   "ASPIRIN",
+   "BACITRACIN",
+   "BENZALKONIUM CHLORIDE",
+   "BENZOCAINE",
+   "ISOPROPYL ALCOHOL",
+   "LIDOCAINE",
+   "NEOMYCIN",
+   "POLYMYXIN B",
+   "WATER"
+  ],
+  "labels": 10,
+  "share": 0.8
+ },
+ "giant": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 10,
+  "share": 0.8
+ },
+ "beaueli": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 10,
+  "share": 0.9
+ },
+ "vegetable": {
+  "ingredients": [
+   "SENNOSIDES"
+  ],
+  "labels": 10,
+  "share": 0.9
+ },
+ "real": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 10,
+  "share": 0.8
+ },
+ "chocolated": {
+  "ingredients": [
+   "SENNOSIDES"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "systane": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 400",
+   "PROPYLENE GLYCOL"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "skopko": {
+  "ingredients": [
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "hydrocortisoneanti": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "healqu": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "inked": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "iolite": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "autobrush": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "orraya": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "market": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 10,
+  "share": 0.9
+ },
+ "astoneafirst": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 10,
+  "share": 0.9
+ },
+ "core": {
+  "ingredients": [
+   "DEXTRAN 70",
+   "POLYETHYLENE GLYCOL 400",
+   "POVIDONE",
+   "TETRAHYDROZOLINE"
+  ],
+  "labels": 10,
+  "share": 0.8
+ },
+ "less": {
+  "ingredients": [
+   "MECLIZINE"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "hyveeblue": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "ibuprofeninfants": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "aokep": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 10,
+  "share": 1.0
+ },
+ "pharbetol": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "nelly": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "bosley": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "lidocream": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "hemorrhoidalmaximum": {
+  "ingredients": [
+   "GLYCERIN",
+   "PETROLATUM",
+   "PHENYLEPHRINE",
+   "PRAMOXINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "eight": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "burts": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 9,
+  "share": 0.89
+ },
+ "perricone": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "hallssugar": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "asepxia": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "tumschewy": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "mintox": {
+  "ingredients": [
+   "ALUMINUM HYDROXIDE",
+   "MAGNESIUM HYDROXIDE",
+   "SIMETHICONE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "publixbacitracin": {
+  "ingredients": [
+   "BACITRACIN"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "camphora": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "aspirinregular": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "laxativemaximum": {
+  "ingredients": [
+   "SENNOSIDES"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "rest": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "viofairy": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "inkkulture": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "inkorporated": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "numbr": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "tattoogirl": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "ancalimafirst": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "curetechfirst": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "daburfirst": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "epicfirst": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "oopsiefirst": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "wpgcng": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "afeioft": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "halenqivo": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "ythrevh": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "zovqyxn": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "barbie": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 9,
+  "share": 0.89
+ },
+ "optic": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 9,
+  "share": 1.0
+ },
+ "maokang": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "kaopectate": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "clearskin": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "claritinreditabs": {
+  "ingredients": [
+   "LORATADINE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "lamisil": {
+  "ingredients": [
+   "TERBINAFINE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "concentrated": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "purelife": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "fortify": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "dendracin": {
+  "ingredients": [
+   "CAPSAICIN",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "ricola": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "frankincense": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "aspirinchewable": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "lidozen": {
+  "ingredients": [
+   "LIDOCAINE",
+   "MENTHOL"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "prime": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 8,
+  "share": 0.88
+ },
+ "otix": {
+  "ingredients": [
+   "CARBAMIDE PEROXIDE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "pharbetolregular": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "crayola": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "antacidpeppermint": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 8,
+  "share": 1.0
+ },
+ "topicale": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "prep": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "dovedermacare": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "kalaya": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "isomers": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "vagicaine": {
+  "ingredients": [
+   "BENZOCAINE",
+   "RESORCINOL"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "sally": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 7,
+  "share": 0.86
+ },
+ "digestive": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "thayers": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "avant": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "reliable": {
+  "ingredients": [
+   "OXYMETAZOLINE"
+  ],
+  "labels": 7,
+  "share": 0.86
+ },
+ "firefly": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "count": {
+  "ingredients": [
+   "CAPSAICIN"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "alba": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "ojiog": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "triadine": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "freeze": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "acetaminophenpain": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "zantac": {
+  "ingredients": [
+   "FAMOTIDINE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "sootheultra": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "gavilax": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 3350"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "cvsextra": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 7,
+  "share": 0.86
+ },
+ "dimaphen": {
+  "ingredients": [
+   "BROMPHENIRAMINE",
+   "DEXTROMETHORPHAN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "antacidultra": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "walmart": {
+  "ingredients": [
+   "ASPIRIN",
+   "CAFFEINE"
+  ],
+  "labels": 7,
+  "share": 0.86
+ },
+ "post": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "crestbubblegum": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "creststrawberry": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "glowing": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "business": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 7,
+  "share": 1.0
+ },
+ "biotemper": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "tinactin": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "halodine": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "acetaminophenfor": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "sanar": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "oudetas": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "cinnafresh": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "corinz": {
+  "ingredients": [
+   "CETYLPYRIDINIUM"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "tula": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "claritinchewables": {
+  "ingredients": [
+   "LORATADINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "kiehls": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "hemorrhoidalointment": {
+  "ingredients": [
+   "MINERAL OIL",
+   "PETROLATUM",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "theratears": {
+  "ingredients": [
+   "CARBOXYMETHYLCELLULOSE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "charmpoo": {
+  "ingredients": [
+   "MICONAZOLE"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "derma": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "mintblast": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "supreme": {
+  "ingredients": [
+   "CALCIUM CARBONATE",
+   "MAGNESIUM HYDROXIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "comfortox": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "gumnumb": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "zylotrol": {
+  "ingredients": [
+   "LIDOCAINE",
+   "MENTHOL"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "cetaphil": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "topcaremedicated": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "mixed": {
+  "ingredients": [
+   "BENZOCAINE",
+   "DEXTROMETHORPHAN"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "aleveeasy": {
+  "ingredients": [
+   "NAPROXEN"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "alevecaplets": {
+  "ingredients": [
+   "NAPROXEN"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "totclear": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "unpa": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "fjmrwqk": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "loauiul": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "qxmguy": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "xzkhdiv": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "excedrinextra": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "ASPIRIN",
+   "CAFFEINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "emory": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "wellstar": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "wellstarlip": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "sefudun": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "frnxuc": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "envio": {
+  "ingredients": [
+   "BENZOYL PEROXIDE",
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "ottffss": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "sensicaine": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "scholls": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "safly": {
+  "ingredients": [
+   "BENZALKONIUM CHLORIDE",
+   "LIDOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "supersmileprofessional": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "phisoderm": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 0.83
+ },
+ "watermelon": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "equalinemedicated": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "himalaya": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "antiflatulent": {
+  "ingredients": [
+   "SIMETHICONE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "opcon": {
+  "ingredients": [
+   "NAPHAZOLINE",
+   "PHENIRAMINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "careonemoisturizing": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "doloneuro": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "juanchi": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "kaisasa": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "zestymint": {
+  "ingredients": [
+   "CETYLPYRIDINIUM"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "linkus": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "leaderultra": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "antacidchildrens": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "soothechildrens": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "folupia": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "weeks": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "coachs": {
+  "ingredients": [
+   "ASPIRIN",
+   "BENZALKONIUM CHLORIDE",
+   "ISOPROPYL ALCOHOL",
+   "LIDOCAINE",
+   "WATER"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "burnrelief": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "audiologist": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "quatriderm": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 6,
+  "share": 1.0
+ },
+ "perioe": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "flonase": {
+  "ingredients": [
+   "FLUTICASONE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "decure": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "spesolskii": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "hysan": {
+  "ingredients": [
+   "CAMPHOR",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "audiologists": {
+  "ingredients": [
+   "CARBAMIDE PEROXIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "pharma": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "kuribl": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "dermad": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "mojito": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "kopa": {
+  "ingredients": [
+   "MICONAZOLE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "barmicil": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "byoma": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "hallshoney": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "apap": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "magsoothium": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "antibacterial": {
+  "ingredients": [
+   "BENZALKONIUM CHLORIDE",
+   "LIDOCAINE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "clearskinblemish": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "alpha": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "tylenolextra": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "rxclothing": {
+  "ingredients": [
+   "CAPSAICIN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "suavenourishing": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "suaverevitalizing": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "nulido": {
+  "ingredients": [
+   "LIDOCAINE",
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "modesa": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "ibealee": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "gutzy": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "pharbedryl": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "lotriminantifungal": {
+  "ingredients": [
+   "MICONAZOLE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "clearing": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "early": {
+  "ingredients": [
+   "POTASSIUM NITRATE",
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "twilight": {
+  "ingredients": [
+   "POTASSIUM NITRATE",
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "skinceuticals": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "cheezheng": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "trauma": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "buscapina": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE",
+   "PYRILAMINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "nioxin": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "sleepeze": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "safewaydandruff": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "smartrx": {
+  "ingredients": [
+   "METHYL SALICYLATE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "lumbar": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "prilosec": {
+  "ingredients": [
+   "OMEPRAZOLE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "carmex": {
+  "ingredients": [
+   "CAMPHOR",
+   "PETROLATUM"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "crestdensify": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "ibuprofenpain": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "blink": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 400"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "mucosan": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "adellina": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "fortinia": {
+  "ingredients": [
+   "CLOTRIMAZOLE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "aromatica": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "stridex": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "fungi": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "goodnites": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "cetafen": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "mejoralito": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "extreme": {
+  "ingredients": [
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "flonaseallergy": {
+  "ingredients": [
+   "FLUTICASONE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "hydrator": {
+  "ingredients": [
+   "BENZOYL PEROXIDE",
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "komxsum": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "colirio": {
+  "ingredients": [
+   "GLYCERIN",
+   "NAPHAZOLINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "full": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "hymyyxgs": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "senexon": {
+  "ingredients": [
+   "DOCUSATE",
+   "SENNOSIDES"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "aleveheadache": {
+  "ingredients": [
+   "NAPROXEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "single": {
+  "ingredients": [
+   "BACITRACIN"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "omplen": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "hallsmentholyptus": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "feverall": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "livebetter": {
+  "ingredients": [
+   "NEOMYCIN",
+   "POLYMYXIN B",
+   "PRAMOXINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "frida": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "targeted": {
+  "ingredients": [
+   "BENZOYL PEROXIDE"
+  ],
+  "labels": 5,
+  "share": 0.8
+ },
+ "careoneorange": {
+  "ingredients": [
+   "PSYLLIUM"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "keranique": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "aacetaminophen": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "IBUPROFEN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "multihealth": {
+  "ingredients": [
+   "PSYLLIUM"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "tumssmoothies": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "coldchildrens": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "glintfirst": {
+  "ingredients": [
+   "BACITRACIN"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "katinko": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "cafizetamol": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "mejoral": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "migrafein": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "CAFFEINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "careonemedicated": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "krogermedicated": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "renewaldandruff": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "anestesico": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "solumira": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "calaclear": {
+  "ingredients": [
+   "PRAMOXINE",
+   "ZINC ACETATE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "youggle": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "arlun": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "tuiwaro": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "nownoon": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "jorvinl": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 5,
+  "share": 1.0
+ },
+ "proctozone": {
+  "ingredients": [
+   "BISACODYL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "feel": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "castellani": {
+  "ingredients": [
+   "PHENOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "mylicon": {
+  "ingredients": [
+   "SIMETHICONE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "fungisolve": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "beambalm": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "emmi": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "innerbloom": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "buenos": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "somnapureclinical": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "provault": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "aprodine": {
+  "ingredients": [
+   "PSEUDOEPHEDRINE",
+   "TRIPROLIDINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "caudalie": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "bonine": {
+  "ingredients": [
+   "MECLIZINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "vbbv": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "blackhead": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "lixuhya": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "nature": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "dermazinc": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "picklebalm": {
+  "ingredients": [
+   "LIDOCAINE",
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "kenkoderm": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "zegerid": {
+  "ingredients": [
+   "OMEPRAZOLE",
+   "SODIUM BICARBONATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "childrensoutrageous": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ouch": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "killa": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "freshkote": {
+  "ingredients": [
+   "POLYVINYL ALCOHOL",
+   "POVIDONE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "pacifica": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "biocence": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "THYMOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "mucinexdm": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "tibetree": {
+  "ingredients": [
+   "CAMPHOR"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ibuprofenimmediate": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "safeyway": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "quabic": {
+  "ingredients": [
+   "SODIUM BICARBONATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "nocto": {
+  "ingredients": [
+   "DOXYLAMINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "aquafresh": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ralli": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "linhart": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "upset": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "minoxidilhairgrowthspray": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "humane": {
+  "ingredients": [
+   "BENZOYL PEROXIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "smile": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "remixdil": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "sleepaid": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "miralax": {
+  "ingredients": [
+   "POLYETHYLENE GLYCOL 3350"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "freshenup": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "aiilo": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "atrix": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "eelhoe": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "moon": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "even": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "uber": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "smarth": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "butterflys": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "pluspharma": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ronxiva": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "orbitol": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "reaua": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "albertson": {
+  "ingredients": [
+   "LIDOCAINE",
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "stress": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "nutralox": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "apothecare": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "tenalif": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "zzzquilnighttime": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "clarus": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "gravol": {
+  "ingredients": [
+   "DIMENHYDRINATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "capsaicinexternal": {
+  "ingredients": [
+   "CAPSAICIN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "tylenolregular": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "naikeing": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ionite": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "eversmile": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "peach": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "urban": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "shopkins": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "acetaminophencaplet": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "orthogel": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "theragesic": {
+  "ingredients": [
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "hero": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "asplip": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ethyl": {
+  "ingredients": [
+   "ALCOHOL",
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "phazyme": {
+  "ingredients": [
+   "SIMETHICONE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "antiphlamine": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "zsayro": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "heating": {
+  "ingredients": [
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ampigrin": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "DEXTROMETHORPHAN",
+   "DOXYLAMINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ebsl": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ebss": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "conex": {
+  "ingredients": [
+   "DEXBROMPHENIRAMINE",
+   "PSEUDOEPHEDRINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "skinaris": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "thrylia": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "providone": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "scope": {
+  "ingredients": [
+   "CETYLPYRIDINIUM"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "olivita": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "amazinglink": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "sool": {
+  "ingredients": [
+   "DOCUSATE",
+   "SENNOSIDES"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "activice": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "quip": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "bumooly": {
+  "ingredients": [
+   "METHYL SALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "hyundai": {
+  "ingredients": [
+   "METHYL SALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "alaway": {
+  "ingredients": [
+   "KETOTIFEN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ioline": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "exsel": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "veneno": {
+  "ingredients": [
+   "METHYL SALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "dermedial": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "xexlvov": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "fluoridetoothpaste": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "karl": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "vistacaine": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "sanafitilextra": {
+  "ingredients": [
+   "SIMETHICONE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "sams": {
+  "ingredients": [
+   "PSYLLIUM"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "tolfyra": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "cheratussin": {
+  "ingredients": [
+   "CODEINE",
+   "GUAIFENESIN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "walgreenchildrens": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "lifecell": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "ocsinl": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "walgreenultra": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 4,
+  "share": 1.0
+ },
+ "supersmile": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "premieres": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "kofal": {
+  "ingredients": [
+   "METHYL SALICYLATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dandrene": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "texture": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "mugwort": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "vilihoou": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "nervive": {
+  "ingredients": [
+   "LIDOCAINE",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "kleer": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "krogerburn": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "hemorroidal": {
+  "ingredients": [
+   "PHENYLEPHRINE",
+   "WITCH HAZEL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tanners": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "clinpro": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "xlear": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "oxify": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "siltussin": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "close": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "benzoazeline": {
+  "ingredients": [
+   "BENZOYL PEROXIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "diprospan": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "quadriderm": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "cryofreeze": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "parodontaxcomplete": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "salicylicum": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bekunis": {
+  "ingredients": [
+   "SENNOSIDES"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "profoot": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "daniel": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "rexallaloe": {
+  "ingredients": [
+   "SELENIUM SULFIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "lidozall": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "ragkun": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tiege": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "pataday": {
+  "ingredients": [
+   "OLOPATADINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "suaveinvigorating": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "opusmeds": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "stafenit": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "alevai": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "lidoguard": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "societe": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dolodol": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "ASPIRIN",
+   "CAFFEINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "rugbycherry": {
+  "ingredients": [
+   "PHENOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "topcarecherry": {
+  "ingredients": [
+   "PHENOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "sigform": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "alleroff": {
+  "ingredients": [
+   "CETIRIZINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "hairna": {
+  "ingredients": [
+   "MENTHOL",
+   "PANTHENOL",
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "lexi": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bareminerals": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tinea": {
+  "ingredients": [
+   "CLOTRIMAZOLE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "naphcon": {
+  "ingredients": [
+   "NAPHAZOLINE",
+   "PHENIRAMINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "calypxo": {
+  "ingredients": [
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "medterra": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "fojzexn": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "biofreezementhol": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "axefreeze": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "genital": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "willo": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tripleantibioticointmentandpainrelief": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B",
+   "PRAMOXINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dawnmist": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "phisodermclean": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "acticon": {
+  "ingredients": [
+   "DEXBROMPHENIRAMINE",
+   "PSEUDOEPHEDRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "teeny": {
+  "ingredients": [
+   "SIMETHICONE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dologen": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "DEXBROMPHENIRAMINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "sominex": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tong": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "assuredbug": {
+  "ingredients": [
+   "SODIUM BICARBONATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "soom": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "softlips": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "wegmans": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "betadine": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "armor": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "surgical": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "promolaxin": {
+  "ingredients": [
+   "DOCUSATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "painfix": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "counteractib": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "lanlijen": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "clearskinblackhead": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "leahue": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "reed": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL",
+   "METHYL SALICYLATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "halsa": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "china": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bisacodylstimulant": {
+  "ingredients": [
+   "BISACODYL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "libera": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dibromm": {
+  "ingredients": [
+   "BROMPHENIRAMINE",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "liposomal": {
+  "ingredients": [
+   "LIDOCAINE",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "fruit": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "pharbest": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "crestnew": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "capron": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "PYRILAMINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "fuzyat": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "anesgerm": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bismatrol": {
+  "ingredients": [
+   "BISMUTH SUBSALICYLATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bikini": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "neuromuscular": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dentree": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "alevex": {
+  "ingredients": [
+   "CAMPHOR",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "laxativeenteric": {
+  "ingredients": [
+   "BISACODYL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "eayonyum": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "eayonyumt": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dermafit": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "hydrocortisonemaximum": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "laxacin": {
+  "ingredients": [
+   "DOCUSATE",
+   "SENNOSIDES"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "truwell": {
+  "ingredients": [
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "milia": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "medis": {
+  "ingredients": [
+   "SODIUM BICARBONATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bisacodylenteric": {
+  "ingredients": [
+   "BISACODYL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tumsnaturals": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "derman": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "lidocore": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "lotriminaf": {
+  "ingredients": [
+   "MICONAZOLE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "spotless": {
+  "ingredients": [
+   "BENZOYL PEROXIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "aromalief": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "follixil": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "bronkids": {
+  "ingredients": [
+   "CHLORPHENIRAMINE",
+   "DEXTROMETHORPHAN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "oniadba": {
+  "ingredients": [
+   "TOLNAFTATE",
+   "UNDECYLENIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "todays": {
+  "ingredients": [
+   "OXYMETAZOLINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "betadinesolution": {
+  "ingredients": [
+   "POVIDONE IODINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "correct": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "naturopathica": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "miss": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "publixmaximum": {
+  "ingredients": [
+   "OXYMETAZOLINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "chamber": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "medactive": {
+  "ingredients": [
+   "STANNOUS FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "walgreencherry": {
+  "ingredients": [
+   "GUAIFENESIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "ecotrin": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "hallscherry": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "mielle": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "oripan": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "guaiasorbdm": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "anecream": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "dryello": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "mapap": {
+  "ingredients": [
+   "ACETAMINOPHEN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "saliskin": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "vivant": {
+  "ingredients": [
+   "BENZOYL PEROXIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "numbskin": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "suavemen": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "atozcup": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "elgin": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tecnu": {
+  "ingredients": [
+   "DIPHENHYDRAMINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "aspire": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "suaveprofessionals": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "hallsstrawberry": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tusslin": {
+  "ingredients": [
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "chigg": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "aquawhite": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "rokbacap": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "anorectal": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "fixmyskin": {
+  "ingredients": [
+   "HYDROCORTISONE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "ibuprofendye": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "theraworx": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "proprinal": {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "effaclar": {
+  "ingredients": [
+   "ADAPALENE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tina": {
+  "ingredients": [
+   "LIDOCAINE",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "silace": {
+  "ingredients": [
+   "DOCUSATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "clearskinclear": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "sinu": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "phofay": {
+  "ingredients": [
+   "SALICYLIC ACID"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "colgatebaking": {
+  "ingredients": [
+   "SODIUM MONOFLUOROPHOSPHATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "umendra": {
+  "ingredients": [
+   "CLOTRIMAZOLE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "jengufun": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "kongdy": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "broncomarexpectorant": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "novalginachildren": {
+  "ingredients": [
+   "ACETAMINOPHEN",
+   "DEXTROMETHORPHAN",
+   "GUAIFENESIN",
+   "PHENYLEPHRINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "wintergreen": {
+  "ingredients": [
+   "POTASSIUM NITRATE",
+   "SODIUM FLUORIDE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "cannarelief": {
+  "ingredients": [
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "acido": {
+  "ingredients": [
+   "ASPIRIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "vaporising": {
+  "ingredients": [
+   "CAMPHOR",
+   "EUCALYPTUS OIL",
+   "MENTHOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "amber": {
+  "ingredients": [
+   "EUCALYPTOL",
+   "MENTHOL",
+   "METHYL SALICYLATE",
+   "THYMOL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "matrix": {
+  "ingredients": [
+   "PYRITHIONE ZINC"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "neuriterx": {
+  "ingredients": [
+   "CAPSAICIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "balsamo": {
+  "ingredients": [
+   "METHYL SALICYLATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "spraypain": {
+  "ingredients": [
+   "CAPSAICIN"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tokisansore": {
+  "ingredients": [
+   "BENZOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "aijieyo": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "suai": {
+  "ingredients": [
+   "MINOXIDIL"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "aipatch": {
+  "ingredients": [
+   "LIDOCAINE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tribiotic": {
+  "ingredients": [
+   "BACITRACIN",
+   "NEOMYCIN",
+   "POLYMYXIN B"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "sanafitil": {
+  "ingredients": [
+   "TOLNAFTATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "tumsextra": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ },
+ "alkums": {
+  "ingredients": [
+   "CALCIUM CARBONATE"
+  ],
+  "labels": 3,
+  "share": 1.0
+ }
+}

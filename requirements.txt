@@ -1,0 +1,7 @@
+fastapi
+numpy
+pandas
+requests
+sentence-transformers
+tqdm
+uvicorn
